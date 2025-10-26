@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(180, 241, 241);
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+    color: black;
+    text-transform: capitalize;
+}
+h1{
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    color: #1a7a7a;
+}
+.content{
+    margin: 0px 200px;
+}
+.btn{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.bttn{
+    background-color: #1a7a7a;
+    padding: 10px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    color: white;
+}
+/* navber */
+.heading_content{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: white;
+    padding: 10px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.logo h1{
+    color: rgb(48, 177, 177);
+    text-transform: capitalize;
+    background-color: #1a7a7a;
+    padding: 20px;
+    border-radius: 50%;
+}
+.o{
+    color: white;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+/* navber end */
+/* banner */
+.banner{
+    background-image: url(image/banner.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 150px;
+    color: #1a7a7a;
+}    
+/* banner end */
+/* text img */
+.flex{
+    display: flex;
+    background-color: #f2eaea;
+    padding: 20px;
+}
+.text{
+    background-color: white;
+}
+.text h1{
+    margin: 60px;
+    margin-bottom: 10px;
+}
+.text p{
+    margin: 30px;
+}
+.imge img{
+    height: 400px;
+}
+.botm{
+    font-size: 20px;
+    margin-left: 30px;
+}
+.bott{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+/* text img end */
+/* banner 2 */
+.banner2{
+    background-image: url(image/banner\ 2.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+    color: #1a7a7a;
+}
+.banner2 h1{
+    padding-top: 50px;
+    padding-left: 150px;
+}    
+.banner2 p{
+    padding-left: 150px;
+}
+.bton{
+    margin: 30px 150px;
+    font-size: 20px;
+}
+/* banner 2 end */
+.end{
+    background-color: white;
+    padding: 20px;
+}
+.footer{
+    display: flex;
+}
+.tax{
+    margin: 50px;
+}
+.para{
+    margin: 50px;
+}
+.bottm{
+    margin-left: 300px;
+    font-size: 20px;
+}
